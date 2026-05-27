@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enemy_Mushroom
+  m_Controller: {fileID: 9100000, guid: 9e8a5170ecfa6dd478b596c271005e0f, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: b0491df6602ff5f4c9edcdb6f6e50785, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fb7fdcb58227d1e41bf74494d027258b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 14c8058c42a7a3245b9139e1029a0563, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 036f7ccd41b6c9d40a96797f63520c35, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: af14bbfa3b3ab784c96fffba41b57d60, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 036f7ccd41b6c9d40a96797f63520c35, type: 2}
